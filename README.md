@@ -94,6 +94,8 @@ Transparency becomes a product feature.
 
 ## Demo flow (recommended)
 
+Demo link: https://hip-hiring-intent-platform-demo.netlify.app/
+
 1. Open **Reset & seed roles** to generate roles across low / medium / frozen states  
 2. Go to **Jobs** to see intent ranking at a glance  
 3. Open a role → simulate interviews until it freezes  
